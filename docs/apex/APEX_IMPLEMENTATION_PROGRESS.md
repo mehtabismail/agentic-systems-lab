@@ -87,7 +87,7 @@ For each new material decision, add an ADR file under `docs/decisions/` or recor
 - [ ] Write initial Architecture Decision Records.
 
 ### Milestone 1 — Platform foundation
-- [ ] Create repository and project skeleton.
+- [x] Create repository and project skeleton. (2026-12-17, [PR #1](https://github.com/mehtabismail/agentic-systems-lab/pull/1): phase folders, uv workspace, docs, ADR/checkpoint templates; lint and type checks pass)
 - [ ] Create FastAPI application (if selected).
 - [ ] Configure database and migrations.
 - [ ] Implement organization and project entities.
@@ -165,6 +165,7 @@ Only list components here after they have actually been implemented and verified
 | Harness architecture document | DOCUMENT CREATED | `APEX_AGENT_HARNESS_ARCHITECTURE.md` | Architecture specification, not implementation |
 | Technical architecture document | DOCUMENT CREATED | `APEX_TECHNICAL_ARCHITECTURE.md` | Proposed design |
 | Progress tracker | DOCUMENT CREATED | `APEX_IMPLEMENTATION_PROGRESS.md` | Initialized |
+| Repository skeleton | IMPLEMENTED | [PR #1](https://github.com/mehtabismail/agentic-systems-lab/pull/1), repo root | Structure and tooling only; no APEX platform code. Layout ADR 0015 still Proposed |
 | Backend | NOT STARTED | — | — |
 | Database | NOT STARTED | — | — |
 | Agent harness code | NOT STARTED | — | Documented, not implemented |
