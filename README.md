@@ -6,6 +6,18 @@ The platform should take a high-level objective, break it into tasks, plan, dele
 
 The point is not to learn to use existing agents. It is to understand how they work inside, and to engineer agentic systems that are reliable because they are **well-designed, observable, bounded and recoverable**, not because they are allowed to act without control.
 
+## Project APEX
+
+The concrete target for the platform is **Project APEX**, an autonomous AI game studio. Its document pack lives in [`docs/apex/`](docs/apex/), in this order of authority:
+
+1. [Master Context](docs/apex/APEX_MASTER_CONTEXT.md): the source of truth for the business vision (what and why).
+2. [Agent Harness Architecture](docs/apex/APEX_AGENT_HARNESS_ARCHITECTURE.md): how individual agents execute controlled work. **Proposed, not yet validated.**
+3. [Technical Architecture](docs/apex/APEX_TECHNICAL_ARCHITECTURE.md): how the complete platform may be built. **Proposed, not yet validated.**
+4. [Implementation Progress](docs/apex/APEX_IMPLEMENTATION_PROGRESS.md): the living tracker of what has actually been decided and built, and what comes next.
+5. [README](docs/apex/README.md): how the documents relate.
+
+These documents set the architecture and planning baseline. They do not mean any part of APEX has been implemented. The first serious engineering milestone is a small **agent harness proof of concept**, built in Phase 1 (see [`01-agent-from-scratch/`](01-agent-from-scratch/)).
+
 ## How this repo is organised
 
 One folder per roadmap phase. Each phase builds on the ones before it, and each ends with something that runs plus a check of understanding.
@@ -24,6 +36,7 @@ One folder per roadmap phase. Each phase builds on the ones before it, and each 
 
 Other folders:
 
+- [`docs/apex/`](docs/apex/) holds the Project APEX document pack (above).
 - [`docs/decisions/`](docs/decisions/) holds Architecture Decision Records (ADRs): one short file per decision, with the options considered and why we chose one.
 - [`docs/checkpoints/`](docs/checkpoints/) holds a checkpoint at the end of each milestone, in a fixed template.
 - [`CLAUDE.md`](CLAUDE.md) holds the working rules for Claude (and anyone else) contributing here.
@@ -32,7 +45,7 @@ The phase order and timing come from the roadmap, which is still a proposal unde
 
 ## Tooling
 
-Python is the main language. The toolchain is chosen in [ADR 0001](docs/decisions/0001-monorepo-layout-and-python-tooling.md):
+Python is the main language. The toolchain is chosen in [ADR 0015](docs/decisions/0015-monorepo-layout-and-python-tooling.md):
 
 - [uv](https://docs.astral.sh/uv/) for Python versions, virtual environments, dependencies and the workspace (think `pnpm` + `nvm` in one).
 - [Ruff](https://docs.astral.sh/ruff/) for linting and formatting (ESLint + Prettier).
@@ -56,4 +69,4 @@ Each module that has code becomes a uv workspace member with its own `pyproject.
 
 ## Status
 
-Phase 0: repo set up, roadmap under review, no module code yet. See the latest [checkpoint](docs/checkpoints/).
+Phase 0: repo set up, roadmap under review, APEX docs added, first module (harness PoC) proposed. No module code yet. See the latest [checkpoint](docs/checkpoints/).

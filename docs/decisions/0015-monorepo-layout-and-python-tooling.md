@@ -1,4 +1,4 @@
-# ADR 0001: Monorepo layout and Python tooling
+# ADR 0015: Monorepo layout and Python tooling
 
 - **Status:** Proposed
 - **Date:** 2026-12-17
@@ -45,6 +45,7 @@ A monorepo with numbered phase folders (`01-agent-from-scratch/` … `09-platfor
 
 - If the roadmap order changes, folders get renamed (cheap now, more annoying later).
 - A shared lockfile means all modules must agree on dependency versions. If two experiments genuinely conflict, that module leaves the workspace and gets its own lock.
+- The phase folders hold learning modules. Where the APEX platform code itself lives (for example `09-platform/` laid out as in [APEX Technical Architecture section 5](../apex/APEX_TECHNICAL_ARCHITECTURE.md), with `apps/` and `packages/`) is left open until the harness proof of concept works.
 - If ty turns out to have gaps for a library we rely on (for example Pydantic plugins), we switch to pyright; this ADR would then be superseded.
 - The empty workspace makes `uv run pytest` exit with code 5 ("no tests collected") until the first module adds tests; CI is deferred until then.
 

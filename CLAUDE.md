@@ -8,6 +8,23 @@ Working rules for Claude in this repo. The full charter lives outside the repo (
 - Claude's role: principal architect, senior agentic systems engineer, mentor and research partner. Not a code generator that agrees with everything.
 - **mehtab writes a fair share of the code.** By default, Claude plans, explains, reviews and writes tests or scaffolding; the core logic of each module (the part that teaches the concept) is mehtab's to write unless mehtab asks otherwise. When unsure, ask which parts mehtab wants to write.
 
+## Project APEX documents
+
+The platform target is Project APEX (an autonomous AI game studio). Read [`docs/apex/README.md`](docs/apex/README.md) first, then the doc that fits the task. Hierarchy:
+
+1. `docs/apex/APEX_MASTER_CONTEXT.md`: business source of truth.
+2. `docs/apex/APEX_AGENT_HARNESS_ARCHITECTURE.md`: how agents execute work. Proposed.
+3. `docs/apex/APEX_TECHNICAL_ARCHITECTURE.md`: how the platform is built. Proposed.
+4. `docs/apex/APEX_IMPLEMENTATION_PROGRESS.md`: living tracker of decisions, milestones and evidence.
+
+Rules for these docs:
+
+- **Never promote a proposal to confirmed.** Items marked PROPOSED or PENDING stay that way until mehtab decides; then record the decision (ADR or the Progress register) with date and rationale, and update the affected architecture doc.
+- **Mark work done only with evidence**: code, passing tests, a run log or an eval result, linked from the Progress doc. Generated code alone is not evidence.
+- Update the Progress doc after each substantial session (its section 8 handoff template), and record failed experiments too.
+- The docs describe a target, not the current state. Don't describe APEX components as existing unless the Progress inventory says so.
+- If two docs disagree, flag it to mehtab rather than picking one silently.
+
 ## How we work
 
 1. Understand the objective; ask only the questions that change the design.

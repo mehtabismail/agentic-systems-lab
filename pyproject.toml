@@ -24,6 +24,8 @@ members = []
 [tool.ruff]
 line-length = 100
 target-version = "py314"
+# The APEX docs are kept exactly as written; don't let ruff reformat their code samples.
+extend-exclude = ["docs/apex"]
 
 [tool.ruff.lint]
 # E/F: pycodestyle + pyflakes, I: import order, B: bugbear, UP: modern syntax,
