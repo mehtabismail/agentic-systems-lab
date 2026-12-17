@@ -1,0 +1,40 @@
+# Workspace root. Not a package itself: it only holds shared dev tools and settings.
+# Modules with code join as workspace members (each with its own pyproject.toml).
+[project]
+name = "agentic-systems-lab"
+version = "0.0.0"
+description = "Learning lab and build log for an autonomous agent orchestration platform"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = []
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2",
+    "ruff>=0.17",
+    "ty>=1.5",
+]
+
+[tool.uv]
+package = false
+
+[tool.uv.workspace]
+members = []
+
+[tool.ruff]
+line-length = 100
+target-version = "py314"
+# The APEX docs are kept exactly as written; don't let ruff reformat their code samples.
+extend-exclude = ["docs/apex"]
+
+[tool.ruff.lint]
+# E/F: pycodestyle + pyflakes, I: import order, B: bugbear, UP: modern syntax,
+# SIM: simplifications, RUF: ruff-specific, ASYNC: asyncio pitfalls, S: security (bandit)
+select = ["E", "F", "I", "B", "UP", "SIM", "RUF", "ASYNC", "S"]
+
+[tool.ruff.lint.per-file-ignores]
+"**/tests/**" = ["S101"]  # assert is how pytest works
+
+[tool.pytest.ini_options]
+addopts = "-ra"
+testpaths = ["."]
