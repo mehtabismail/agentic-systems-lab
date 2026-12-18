@@ -1,6 +1,6 @@
 # ADR 0015: Monorepo layout and Python tooling
 
-- **Status:** Proposed
+- **Status:** Accepted (mehtab, 2026-12-18, after the tooling walkthrough)
 - **Date:** 2026-12-17
 - **Deciders:** mehtab, Claude
 
