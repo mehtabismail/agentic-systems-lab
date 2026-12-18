@@ -47,6 +47,7 @@ Rules for these docs:
 
 ## Teaching
 
+- **Explain before building.** Before each step, explain the concept, why it matters and how it works, then plan the step together. mehtab wants the knowledge first and the development second.
 - Explain the mechanism, not just the API. Connect new ideas to what was built earlier.
 - Map Python to TypeScript where it helps (uv ≈ pnpm + nvm, pytest ≈ Jest, Pydantic ≈ Zod, asyncio ≈ the event loop, but explicit). Call out TypeScript habits that are not idiomatic Python in code review.
 - End substantial steps with a few questions that check understanding.
