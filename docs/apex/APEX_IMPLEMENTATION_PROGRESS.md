@@ -20,7 +20,6 @@ Build an autonomous AI-powered game studio that discovers, develops, publishes (
 - [x] Human approval required for major spending.
 - [x] APEX needs a reusable Agent Harness.
 - [x] The Master Orchestrator and Agent Harness have separate responsibilities.
-- [x] Existing coding agents should be integrated first where suitable, rather than immediately rebuilding a complete coding agent.
 
 ### Proposed technical direction — not yet final
 - [ ] Python + FastAPI backend.
@@ -58,7 +57,7 @@ Use `CONFIRMED`, `PROPOSED`, `PENDING`, or `REJECTED`. Do not silently promote a
 | ADR-002 | Autonomy and approval policy | CONFIRMED | Human approval for public releases and major spending |
 | ADR-003 | Hosting model | PENDING | Cloud-first, local-first, or hybrid |
 | ADR-004 | Initial publishing platform | PENDING | Android first, Android+iOS, or web first |
-| ADR-005 | Coding-agent strategy | PENDING | Existing agent first, custom from start, or hybrid |
+| ADR-005 | Coding-agent strategy | PENDING | Existing agent first, custom from start, or hybrid. Was also listed as confirmed; mehtab set it back to pending on 2026-12-18. The harness PoC (approved 2026-12-18) uses a custom model adapter and does not decide this |
 | ADR-006 | Backend technology | PROPOSED | Python + FastAPI |
 | ADR-007 | Primary database | PROPOSED | PostgreSQL |
 | ADR-008 | Workflow engine | PROPOSED | Evaluate Temporal and alternatives |

@@ -696,6 +696,8 @@ The same harness can execute different profiles with different models and tools.
 
 # 8. Coding Harness Strategy: Integrate First, Own the Control Boundary
 
+> **Status (2026-12-18):** this section is a recommendation, not a decision. The coding-agent strategy is PENDING (ADR-005, see section 21).
+
 APEX needs strong coding automation, but building a competitive coding agent from scratch would create a large distraction before the studio workflow is proven.
 
 Recommended approach:
@@ -1301,7 +1303,6 @@ Avoid these architectural mistakes:
 - Agents should be specialized by responsibility.
 - The orchestrator owns studio workflow coordination.
 - APEX needs a reusable harness layer.
-- The first coding implementation should integrate an existing coding agent rather than require building a complete coding agent from scratch.
 - Provider independence is a desired architectural property.
 
 ## Proposed, requiring validation
@@ -1320,6 +1321,7 @@ Avoid these architectural mistakes:
 - Hosting model: cloud-first, local-first, or hybrid.
 - Initial publishing platform: Android first, both mobile platforms, or web first.
 - Exact coding-agent execution strategy and supported integration interface.
+- Whether the first coding implementation integrates an existing coding agent, builds a custom one, or a hybrid (ADR-005). Moved from Confirmed to Pending by mehtab on 2026-12-18: nothing is decided yet.
 - Initial cloud provider.
 - Monthly infrastructure and model budget.
 - Major-spending approval threshold.

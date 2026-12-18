@@ -1,6 +1,6 @@
 # Phase 1: Build your own agent
 
-**Status:** not started. First module proposed below, awaiting mehtab's approval.
+**Status:** not started. First module (harness PoC) approved by mehtab on 2026-12-18. Each step is explained before it is built.
 
 **Goal:** Write an agent loop from scratch with no framework, and learn the model API skills along the way: structured outputs, tool calling, tokens, cost and limits.
 
@@ -12,9 +12,9 @@
 
 ---
 
-## Proposed first module: `harness-poc/` (awaiting approval)
+## First module: `harness-poc/` (approved 2026-12-18, not built yet)
 
-> Nothing here is approved or built yet. This section is a proposal to review, push back on, and then agree.
+> The module scope and success criteria below are approved. The step-by-step design is still agreed one step at a time, after each concept is explained.
 
 ### What it is
 
@@ -22,7 +22,7 @@ A small Python harness that takes a **task contract**, runs a **custom agent loo
 
 It maps to Harness Architecture section 17, Stage 1, with one deliberate change: the adapter is a plain model adapter we write ourselves, not a coding-agent adapter. The Claude Code adapter is Stage 3. Writing the loop first is how you learn what a coding agent does for you, and what the harness must still control when you later wrap one.
 
-> **Doc conflict to resolve:** Harness Architecture section 21 lists "integrate an existing coding agent first" as *Confirmed*, but the Progress register has ADR-005 (coding-agent strategy) as *Pending*. This proposal does not decide ADR-005. It builds the harness boundary first with a model adapter, and keeps the adapter interface ready for a Claude Code adapter in Stage 3. Please confirm which status is right.
+> **Coding-agent strategy is still open** (ADR-005, Pending since 2026-12-18). This module does not decide it. It builds the harness boundary first with a model adapter, and keeps the adapter interface ready for a coding-agent adapter in Stage 3.
 
 ### First exercise
 
